@@ -12,7 +12,7 @@ branded throughout as **Dr. Roshal Mariya**.
 | `services.html` | Services listing |
 | `service-single.html` | Service detail (Root Canal Therapy) |
 | `dentists.html` | Our dentists |
-| `dentist-single.html` | Dentist profile |
+| `dentist-single.html` | Dentist profile (Dr. Roshal Mariya) |
 | `blog.html` | Blog listing |
 | `blog-single.html` | Blog post |
 | `appointment.html` | Make an appointment |
@@ -74,5 +74,6 @@ All motion is CSS-driven and orchestrated by `assets/js/main.js`:
 - The forms are front-end only (`data-demo`); they show a confirmation note instead of posting. Point them at a handler (Formspree, Netlify Forms, your own endpoint) to go live.
 - Homepage statistics (4,500+ patients, 5 years, 20+ treatments, 4.9/5) are **placeholders** standing in for the `xxx` placeholders in the source design — replace with real figures before publishing.
 - The team names on `about.html` / `dentists.html` other than Dr. Roshal Mariya come from the source design and are placeholders.
+- The clinic address on `dentist-single.html` (456 Maple Avenue, Rivertown, California) is still the template's — replace it with the real address.
 - The portrait at `assets/img/dr-roshal-mariya.jpg` is the photo from the supplied design; the lab coat in it is embroidered "Dr. Roshalmaria Thomas". It needs replacing with a photo of Dr. Roshal Mariya.
 - Contact details (`dr.roshaldental@gmail.com`, `+91 80971 21972`) are carried over from the design.
